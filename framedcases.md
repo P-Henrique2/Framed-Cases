@@ -58,4 +58,4 @@ I'm a front-end developer learning to work with AI tools the right way, not by t
 
 ## Contact
 
-Curious how I work or want to talk about a project? [email/contact link]
+Curious how I work or want to talk about a project? [pedrohgr751@gmail.com]
